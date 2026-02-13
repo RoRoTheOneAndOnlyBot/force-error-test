@@ -1,0 +1,11 @@
+{
+  "name": "force-error-test",
+  "version": "1.0.0",
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "scripts": {
+    "build": "echo 'Building...' && node -e \"console.error('Error: Cannot find module \\'axios\\''); process.exit(1)\""
+  }
+}
